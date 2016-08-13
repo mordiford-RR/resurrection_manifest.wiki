@@ -84,9 +84,11 @@
     - 個人的にはOpenGAppsのnanoかpicoあたりが推奨
 4. その他を焼く
     - カスタムカーネルなりXposedなりSuperSUなり
-5. 再起動
+5. `Dalvik/ART Cache` を Wipe する
+    - だいじ
+6. 再起動
     - 正常に起動できなかったらつらい
-6. Enjoy.
+7. Enjoy.
 
 ## Author
 
