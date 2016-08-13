@@ -5,11 +5,17 @@
 ![](https://avatars1.githubusercontent.com/u/4931972?v=3&s=200)
 
 - **UNOFFICIALです**
+    - サポート無し、一切無保証
+- **OTA配信テスト実施中**
+    - 新しいビルドができたらお知らせ
+        - `設定 -> 高度な設定 -> アップデート` から更新の確認を有効化してください
 - `android-6.0.1_r61`
     - セキュリティパッチレベル: `2016-08-05` (最新)
 - UBERTCによる最適化
     - つよい。
     - `gcc version 4.9.4 20160726 (UBERTC-4.9.4)`
+- 本家 [KernelAdiutor](https://github.com/Grarak/KernelAdiutor) の代わりに **[KernelAdiutor-Mod](https://github.com/yoinx/kernel_adiutor)** を使用しています。
+    - おかげで旧UIのままです
 - 削ぎ落とされた無駄のないmanifest (以下に挙げる一部のアプリが含まれていません)
     - apps/
         - AudioFX
@@ -41,10 +47,6 @@
                 - HoloSpiral
                 - NoiseField
                 - PhaseBeam
-- 本家 [KernelAdiutor](https://github.com/Grarak/KernelAdiutor) の代わりに **[KernelAdiutor-Mod](https://github.com/yoinx/kernel_adiutor)** を使用しています。
-    - おかげで旧UIのままです
-- **OTA配信テスト実施中**
-- サポート無し、一切無保証
 
 ## 更新履歴
 
