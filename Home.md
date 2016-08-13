@@ -1,4 +1,7 @@
 # UNOFFICIAL Resurrection Remix v5.7.3
+
+こっちも日本語で書いていくぞ
+
 ![](https://avatars1.githubusercontent.com/u/4931972?v=3&s=200)
 
 - **UNOFFICIALです**
