@@ -92,6 +92,10 @@
     - 正常に起動できなかったらつらい
 7. Enjoy.
 
+## ダウンロード
+
+- [Devices](https://github.com/mordiford/resurrection_manifest/wiki/Devices) を参照のこと。
+
 ## Author
 
 ### lindwurm / ほた
