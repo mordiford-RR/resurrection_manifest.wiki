@@ -104,3 +104,4 @@
         - こっちがAndroid方面の拠点
 - xda: http://forum.xda-developers.com/member.php?u=6024671
     - 頻度低め
+- 寄付: GitHubのプロフィールに書いてるメールアドレス宛にAmazonギフト券とか頂けると今後も活動を継続していく支えになります
