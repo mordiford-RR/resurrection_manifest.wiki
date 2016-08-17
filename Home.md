@@ -96,6 +96,21 @@
 
 - [Devices](https://github.com/mordiford/resurrection_manifest/wiki/Devices) を参照のこと。
 
+## サンクス
+
+### ソースコード
+
+- [Resurrection Remix](https://github.com/ResurrectionRemix)
+- [CyanogenMod](https://github.com/CyanogenMod)
+- [KernelAdiutor-Mod](https://github.com/yoinx/kernel_adiutor)
+- [UBER ToolChain](https://bitbucket.org/DespairFactor/)
+- 以上に対する貢献者と各デバイス向けリポジトリの貢献者各位
+
+### 機材提供
+
+- ahiru ([@Na0ki](https://github.com/Na0ki))
+- SHIMADA Hirofumi ([@dejiko](https://github.com/dejiko))
+
 ## Author
 
 ### lindwurm / ほた
