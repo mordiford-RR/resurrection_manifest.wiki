@@ -1,4 +1,4 @@
-# UNOFFICIAL Resurrection Remix v5.7.3
+# mordiford-RR v5.7.3
 
 こっちも日本語で書いていくぞ
 
