@@ -94,6 +94,9 @@
 ## ダウンロード
 
 - [Devices](https://github.com/mordiford/resurrection_manifest/wiki/Devices) を参照のこと。
+- 追加・廃止はリリースごとにTwitterでの需要を見て判断します。
+- 廃止はアナウンスしたあとでも必要があれば覆せるので要望と動作報告は投げて欲しいです
+    - Google Driveでダウンロード数見れないのでユーザ数把握してません
 
 ## サポート
 
