@@ -1,3 +1,5 @@
+`oneplus2` 以外は持ってないので未テストです。Twitterにて動作報告ください。
+
 ### OnePlus 2 (`oneplus2`)
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7N3Rocm9DeGRkTkU)
@@ -21,3 +23,7 @@
 ### Huawei GR5/Honor 5X (`kiwi`)
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7QUVRQVNGbGZtZ28)
+
+### Samsung GALAXY J (`sc02f`)
+
+- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7VUwxZ0ZzNnJEZzQ)
