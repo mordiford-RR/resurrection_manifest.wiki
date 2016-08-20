@@ -5,7 +5,6 @@
 ![](https://avatars1.githubusercontent.com/u/4931972?v=3&s=200)
 
 - **UNOFFICIALです**
-    - サポート無し、一切無保証
 - **OTA配信テスト実施中**
     - 新しいビルドができたらお知らせ
         - `設定 -> 高度な設定 -> アップデート` から更新の確認を有効化してください
@@ -95,6 +94,14 @@
 ## ダウンロード
 
 - [Devices](https://github.com/mordiford/resurrection_manifest/wiki/Devices) を参照のこと。
+
+## サポート
+
+- 基本的にないものと思って
+- 持ってない機種向けが大半なので何かあっても保証はしない
+- 不具合はgistかpastebinあたりにログ貼ってきて
+- Twitterのみ
+- 機能追加はやる気次第で
 
 ## サンクス
 
