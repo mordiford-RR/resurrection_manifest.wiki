@@ -8,11 +8,11 @@
 - **OTA配信テスト実施中**
     - 新しいビルドができたらお知らせ
         - `設定 -> 高度な設定 -> アップデート` から更新の確認を有効化してください
-- `android-6.0.1_r61`
-    - セキュリティパッチレベル: `2016-08-05` (最新)
+- `android-6.0.1_r66`
+    - セキュリティパッチレベル: `2016-09-06` (最新)
 - UBERTCによる最適化
     - つよい。
-    - `gcc version 4.9.4 20160726 (UBERTC-4.9.4)`
+    - `gcc version 4.9.4 20160401 (UBERTC-4.9.4)`
 - 本家 [KernelAdiutor](https://github.com/Grarak/KernelAdiutor) の代わりに **[KernelAdiutor-Mod](https://github.com/yoinx/kernel_adiutor)** を使用しています。
     - おかげで旧UIのままです
 - 削ぎ落とされた無駄のないmanifest (以下に挙げる一部のアプリが含まれていません)
@@ -113,7 +113,7 @@
 - [Resurrection Remix](https://github.com/ResurrectionRemix)
 - [CyanogenMod](https://github.com/CyanogenMod)
 - [KernelAdiutor-Mod](https://github.com/yoinx/kernel_adiutor)
-- [UBER ToolChain](https://bitbucket.org/DespairFactor/)
+- [UBER ToolChain](https://bitbucket.org/UBERTC/)
 - 以上に対する貢献者と各デバイス向けリポジトリの貢献者各位
 
 ### 機材提供
