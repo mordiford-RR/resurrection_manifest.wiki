@@ -15,9 +15,10 @@
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7RmxxRkc2YnJZRnM) ![](https://img.shields.io/badge/Status-Tested-brightgreen.svg?style=flat-square)
 
-### OnePlus One (`bacon`)
+### OnePlus 3 (`oneplus3`)
 
-- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7el9nR1ZsLUxZYjQ) ![](https://img.shields.io/badge/Status-Testing-yellow.svg?style=flat-square)
+- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU) ![](https://img.shields.io/badge/Status-Testing-yellow.svg?style=flat-square)
+    - kazari-op3-kernel とかあります
 
 ### Xiaomi Mi 4c/Mi 4S (`libra`/`aqua`)
 
@@ -31,12 +32,12 @@
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7VUwxZ0ZzNnJEZzQ) ![](https://img.shields.io/badge/Status-Untested-orange.svg?style=flat-square)
 
-### OnePlus 3 (`oneplus3`)
-
-- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU) ![](https://img.shields.io/badge/Status-Stopped-red.svg?style=flat-square)
-    - 気が向いたら始めます
-
 ### Huawei GR5/Honor 5X (`kiwi`)
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7QUVRQVNGbGZtZ28) ![](https://img.shields.io/badge/Status-Stopped-red.svg?style=flat-square)
+    - 利用者居ないので一旦停止。
+
+### OnePlus One (`bacon`)
+
+- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7el9nR1ZsLUxZYjQ) ![](https://img.shields.io/badge/Status-Stopped-red.svg?style=flat-square)
     - 利用者居ないので一旦停止。
