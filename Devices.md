@@ -10,6 +10,7 @@
 ### OnePlus 2 (`oneplus2`)
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7N3Rocm9DeGRkTkU) ![](https://img.shields.io/badge/Status-Tested-brightgreen.svg?style=flat-square)
+    - saki-op2-kernel あります
 
 ### Samsung Galaxy Tab Pro 8.4 (`mondrianwifi`)
 
