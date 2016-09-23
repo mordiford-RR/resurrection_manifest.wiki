@@ -5,7 +5,7 @@
 ![](https://img.shields.io/badge/Status-Untested-orange.svg?style=flat-square) | 未所持、動作未確認。報告募集中
 ![](https://img.shields.io/badge/Status-Stopped-red.svg?style=flat-square) | 更新停止、需要あれば再開するので要連絡
 
-動作報告はTwitterでください。
+動作報告はTwitterやメールでください。
 
 ### OnePlus 2 (`oneplus2`)
 
@@ -31,7 +31,7 @@
 
 ### Samsung GALAXY J (`sc02f`)
 
-- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7VUwxZ0ZzNnJEZzQ) ![](https://img.shields.io/badge/Status-Untested-orange.svg?style=flat-square)
+- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7VUwxZ0ZzNnJEZzQ) ![](https://img.shields.io/badge/Status-Testing-yellow.svg?style=flat-square)
 
 ### Huawei GR5/Honor 5X (`kiwi`)
 
