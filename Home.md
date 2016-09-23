@@ -1,4 +1,4 @@
-# mordiford-RR v5.7.3
+# mordiford-RR v5.7.4
 
 こっちも日本語で書いていくぞ
 
@@ -100,13 +100,15 @@
 
 ## サポート
 
-- 基本的にないものと思って
-- 持ってない機種向けが大半なので何かあっても保証はしない
+- 自己責任の下で使用すること、一切の保証はしない
+    - 持ってない機種向けが大半なので
+- 修正対応は場合による
 - 不具合はgistかpastebinあたりにログ貼ってきて
-- Twitterのみ
+- 動作報告ください
+- 基本Twitterのみ、メールは返信遅め
 - 機能追加はやる気次第で
 
-## サンクス
+## サンクス（敬称略）
 
 ### ソースコード
 
@@ -118,8 +120,9 @@
 
 ### 機材提供
 
-- ahiru ([@Na0ki](https://github.com/Na0ki))
-- SHIMADA Hirofumi ([@dejiko](https://github.com/dejiko))
+- ahiru / [@Na0ki](https://github.com/Na0ki)
+- SHIMADA Hirofumi / [@dejiko](https://github.com/dejiko)
+- [さくらインターネット](https://www.sakura.ad.jp/)
 
 ## Author
 
