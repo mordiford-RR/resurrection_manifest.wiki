@@ -21,6 +21,11 @@
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU) ![](https://img.shields.io/badge/Status-Testing-yellow.svg?style=flat-square)
     - kazari-op3-kernel とかあります
 
+### Xiaomi Mi 5 (`gemini`)
+
+- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7cVEyVThjS3RrVzg) ![](https://img.shields.io/badge/Status-Testing-yellow.svg?style=flat-square)
+    - kernelがまだアレな感じなのでXiaomiロゴで止まったらxdaでv5.7.3拾ってboot.img焼いてください
+
 ### Xiaomi Mi 4c/Mi 4S (`libra`/`aqua`)
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7ZXI0dVpnd1hjOEU) ![](https://img.shields.io/badge/Status-Testing-yellow.svg?style=flat-square)
