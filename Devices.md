@@ -25,6 +25,7 @@
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7cVEyVThjS3RrVzg) ![](https://img.shields.io/badge/Status-Testing-yellow.svg?style=flat-square)
     - kernelがまだアレな感じなのでXiaomiロゴで止まったらxdaでv5.7.3拾ってboot.img焼いてください
+    - 人柱になりたくない方はTwitterを見とくと可否がわかるので参考にどうぞ
 
 ### Xiaomi Mi 4c/Mi 4S (`libra`/`aqua`)
 
@@ -37,6 +38,10 @@
 ### Samsung GALAXY J (`sc02f`)
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7VUwxZ0ZzNnJEZzQ) ![](https://img.shields.io/badge/Status-Testing-yellow.svg?style=flat-square)
+
+### HTC One M9 Sprint (`himawhl`)
+
+- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7RG14b1hRd0JISDQ) ![](https://img.shields.io/badge/Status-Testing-yellow.svg?style=flat-square)
 
 ### Huawei GR5/Honor 5X (`kiwi`)
 
