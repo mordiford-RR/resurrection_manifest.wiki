@@ -2,8 +2,8 @@
 ------|-------
 ![](https://img.shields.io/badge/Status-Tested-brightgreen.svg?style=flat-square) | 所持、テスト済
 ![](https://img.shields.io/badge/Status-Testing-yellow.svg?style=flat-square) | 未所持、動作報告あり
-![](https://img.shields.io/badge/Status-Untested-orange.svg?style=flat-square) | 未所持、動作未確認。報告募集中
-![](https://img.shields.io/badge/Status-Stopped-red.svg?style=flat-square) | 更新停止、需要あれば再開するので要連絡
+![](https://img.shields.io/badge/Status-Untested-orange.svg?style=flat-square) | 未所持、動作未確認。 **報告募集中**
+![](https://img.shields.io/badge/Status-Stopped-red.svg?style=flat-square) | 更新停止、 **需要あれば再開するので要連絡**
 
 動作報告はTwitterやメールでください。
 
@@ -11,15 +11,18 @@
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7N3Rocm9DeGRkTkU) ![](https://img.shields.io/badge/Status-Tested-brightgreen.svg?style=flat-square)
     - saki-op2-kernel あります
+    - そろそろ手放します
 
 ### Samsung Galaxy Tab Pro 8.4 (`mondrianwifi`)
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7RmxxRkc2YnJZRnM) ![](https://img.shields.io/badge/Status-Tested-brightgreen.svg?style=flat-square)
+    - 売ります https://gist.github.com/lindwurm/b9558e2cfe1d3b0d569c61550f014d41
 
 ### OnePlus 3 (`oneplus3`)
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU) ![](https://img.shields.io/badge/Status-Testing-yellow.svg?style=flat-square)
     - kazari-op3-kernel とかあります
+    - 近々手元にお迎えします
 
 ### Xiaomi Mi 5 (`gemini`)
 
