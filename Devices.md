@@ -7,22 +7,23 @@
 
 動作報告はTwitterやメールでください。
 
+### OnePlus 3 (`oneplus3`)
+
+- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU) ![](https://img.shields.io/badge/Status-Tested-brightgreen.svg?style=flat-square)
+    - kazari-op3-kernel とかあります
+    - お迎えしました
+
 ### OnePlus 2 (`oneplus2`)
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7N3Rocm9DeGRkTkU) ![](https://img.shields.io/badge/Status-Tested-brightgreen.svg?style=flat-square)
     - saki-op2-kernel あります
-    - そろそろ手放します
+    - 手放しました
 
 ### Samsung Galaxy Tab Pro 8.4 (`mondrianwifi`)
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7RmxxRkc2YnJZRnM) ![](https://img.shields.io/badge/Status-Tested-brightgreen.svg?style=flat-square)
-    - 売ります https://gist.github.com/lindwurm/b9558e2cfe1d3b0d569c61550f014d41
+    - 手放しました
 
-### OnePlus 3 (`oneplus3`)
-
-- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU) ![](https://img.shields.io/badge/Status-Testing-yellow.svg?style=flat-square)
-    - kazari-op3-kernel とかあります
-    - 近々手元にお迎えします
 
 ### Xiaomi Mi 5 (`gemini`)
 
