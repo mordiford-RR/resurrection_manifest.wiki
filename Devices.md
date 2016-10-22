@@ -24,12 +24,10 @@
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7RmxxRkc2YnJZRnM) ![](https://img.shields.io/badge/Status-Tested-brightgreen.svg?style=flat-square)
     - 手放しました
 
-
 ### Xiaomi Mi 5 (`gemini`)
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7cVEyVThjS3RrVzg) ![](https://img.shields.io/badge/Status-Testing-yellow.svg?style=flat-square)
-    - kernelがまだアレな感じなのでXiaomiロゴで止まったらxdaでv5.7.3拾ってboot.img焼いてください
-    - 人柱になりたくない方はTwitterを見とくと可否がわかるので参考にどうぞ
+    - kernelも揃ってきたようなのでそろそろ手付けます
 
 ### Xiaomi Mi 4c/Mi 4S (`libra`/`aqua`)
 
