@@ -12,6 +12,7 @@
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU) ![](https://img.shields.io/badge/Status-Tested-brightgreen.svg?style=flat-square)
     - kazari-op3-kernel とかあります
     - お迎えしました
+    - **OpenGAppsとの組み合わせだと初回起動時にセットアップウィザードがコケるので、一旦GApps無しで初回起動を済ませてからTWRPでGApps焼いてください**
 
 ### OnePlus 2 (`oneplus2`)
 
