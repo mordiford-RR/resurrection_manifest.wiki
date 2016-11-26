@@ -93,10 +93,45 @@
 
 ## ダウンロード
 
-- [Devices](https://github.com/mordiford/resurrection_manifest/wiki/Devices) を参照のこと。
-- 追加・廃止はリリースごとにTwitterでの需要を見て判断します。
-- 廃止はアナウンスしたあとでも必要があれば覆せるので要望と動作報告は投げて欲しいです
-    - Google Driveでダウンロード数見れないのでユーザ数把握してません
+### OnePlus 3 (`oneplus3`)
+
+- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU)
+    - kazari-op3-kernel とかあります
+    - **OpenGAppsとの組み合わせだと初回起動時にセットアップウィザードがコケるので、一旦GApps無しで初回起動を済ませてからTWRPでGApps焼いてください**
+    - **11/10以降**のビルドはOOS **3.2.6**以上のFWを導入済の端末でのみ使用可能です。3.2.4以前では指紋認証が利用不可能です。
+        - **手元で起動したりしなかったりするので安定性が欲しい人は11/6に残ってください**
+
+### OnePlus 2 (`oneplus2`)
+
+- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7N3Rocm9DeGRkTkU)
+    - saki-op2-kernel あります
+    - 手放しました
+
+### Samsung Galaxy Tab Pro 8.4 (`mondrianwifi`)
+
+- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7RmxxRkc2YnJZRnM) ![](https://img.shields.io/badge/Status-Tested-brightgreen.svg?style=flat-square)
+    - 手放しました
+
+### Xiaomi Mi 5 (`gemini`)
+
+- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7cVEyVThjS3RrVzg)
+    - nanami-mi5-kernelあります
+
+### Xiaomi Mi 4c/Mi 4S (`libra`/`aqua`)
+
+- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7ZXI0dVpnd1hjOEU)
+
+### Nubia Z9 Max (`nx512j`)
+
+- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7LXNsZzFrVUJOUFU)
+
+### Samsung GALAXY J (`sc02f`)
+
+- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7VUwxZ0ZzNnJEZzQ)
+
+### HTC One M9 Sprint (`himawhl`)
+
+- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7RG14b1hRd0JISDQ)
 
 ## サポート
 
