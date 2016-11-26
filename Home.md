@@ -1,6 +1,6 @@
 # mordiford-RR v5.8.0
 
-日本語で書いていくぞ
+**Marshmallowな v5.7.4 は [こっち](https://github.com/mordiford-RR/resurrection_manifest/wiki/marshmallow)**
 
 ![](https://avatars1.githubusercontent.com/u/4931972?v=3&s=200)
 
