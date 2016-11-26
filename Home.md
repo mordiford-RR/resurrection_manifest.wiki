@@ -19,6 +19,7 @@
         - Eleven
             - お好みの音楽プレイヤーあるでしょ皆さん
             - わたしは [Shuttle+](https://play.google.com/store/apps/details?id=com.simplecity.amp_pro)
+- 本家RRよりも日本語訳の進行度が高い
 
 ## 更新履歴
 
