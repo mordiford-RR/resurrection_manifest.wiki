@@ -1,4 +1,4 @@
-# DISCONTINUED: このプロジェクトは破棄されました
+# DISCONTINUED: 廃止されました
 
 ## 事象
 
