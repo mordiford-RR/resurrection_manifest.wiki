@@ -1,4 +1,4 @@
-# DISCONTINUED: 廃止されました
+# 廃止ed
 
 ## 事象
 
